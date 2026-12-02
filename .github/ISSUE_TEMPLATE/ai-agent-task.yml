@@ -1,0 +1,36 @@
+name: Việc cho AI agent
+description: Giao một việc rõ phạm vi cho AI agent xử lý qua pull request
+title: "[Agent] "
+labels: ["ai-agent"]
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Kết quả cần đạt
+      description: Mô tả ngắn gọn kết quả cuối cùng mong muốn.
+      placeholder: Ví dụ: Thêm nút xuất Excel cho phiếu khảo sát.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Phạm vi được sửa
+      description: Nêu file hoặc phần được phép sửa; nêu rõ phần không được đổi.
+      placeholder: Chỉ sửa khaosat-attt.html; không đổi nội dung câu hỏi khảo sát.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Tiêu chí hoàn thành
+      description: Cách kiểm tra để biết việc đã đạt.
+      placeholder: Mở trang, nhập dữ liệu mẫu, bấm xuất Excel và kiểm tra file tải xuống.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Lưu ý thêm
+      description: Ràng buộc, dữ liệu mẫu hoặc điểm cần người duyệt quyết định.
+    validations:
+      required: false
